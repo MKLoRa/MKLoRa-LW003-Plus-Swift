@@ -68,7 +68,7 @@ Swift Package Manager
 `MKLoRaWANAISwift` is available through Swift Package Manager. Add the following line to your `Package.swift` dependencies:
 
 ```swift
-.package(url: "https://github.com/MOKO-iOS-Base-Library/MKLoRaWANSwift-AD.git", branch: "main")
+.package(url: "https://github.com/MOKO-iOS-Base-Library/MKLoRaWANSwift-AI.git", branch: "main")
 ```
 
 Or add it via Xcode: File → Add Package Dependencies... and enter the repository URL.
