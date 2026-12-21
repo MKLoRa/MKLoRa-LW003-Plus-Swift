@@ -1,0 +1,694 @@
+941aaec61070c635f4876633d8fe7b8222f2a380	not-for-merge	branch 'main' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e2e7652292535a2b86259dc34653577c38e6e27d	not-for-merge	branch 'renovate/valpackett-swiftcbor-0.x' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a501f8e1cc6d0ac64e3479bfdf076430c8c49357	not-for-merge	branch 'warn' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e12b49bfabcd86fc691ae48adb89ce1edaeaca50	not-for-merge	'refs/pull/1/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+47d76d2a52b834dffef32ed13d0182a4070c5519	not-for-merge	'refs/pull/10/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+84abfd350317e73414da650e809f31ee678e66dd	not-for-merge	'refs/pull/104/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+80d5f3483b54124f04c12f7de5508b6007bb732f	not-for-merge	'refs/pull/106/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c14648d896dc7c5d0212ca8ded88b613b8bd538e	not-for-merge	'refs/pull/107/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2872e8ebc0b7280a7f5e97492276c322ff2f1d7b	not-for-merge	'refs/pull/108/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2fcf9e4b5289086327b126ba6344f7a0c509bada	not-for-merge	'refs/pull/109/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3d067c935f37af2a2d1af3fc09a1fdb6892b4408	not-for-merge	'refs/pull/110/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c3458e45f48d032b7cb678e8d9facfa6ee312f21	not-for-merge	'refs/pull/111/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a0609b4a9ad1dfdfa5131100b334d3cf47026bc5	not-for-merge	'refs/pull/112/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+185d1f3ec5c260cd3495111a3b30bf39c1b0fb4f	not-for-merge	'refs/pull/113/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+92a93404aaa2d81ba9d2cfa8ff95d405e236c0b9	not-for-merge	'refs/pull/115/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bd97c5288e89549b2608226af31c0eebee5edc74	not-for-merge	'refs/pull/116/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+619d46a5a99d1cbb0fc1e9099b6ad63f9253d5a7	not-for-merge	'refs/pull/117/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4ef49087acfee3fb86f7550594e26aceaf072608	not-for-merge	'refs/pull/118/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ba7ae856b2a264593a1c189390a1b1ea2faefd76	not-for-merge	'refs/pull/119/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e12f60168d91686b0d9736b29602f2fe2fe2fe58	not-for-merge	'refs/pull/120/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+05f16109e58f4f978ff061b81a651b249404e7bd	not-for-merge	'refs/pull/123/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eb7abcb3137a8679437390fcfe2155b7cd08fa16	not-for-merge	'refs/pull/124/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5ede0e74bb94fefa99a9b6a530407e3af85955b7	not-for-merge	'refs/pull/125/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7624b6cd1f6710c5cc7db2cf7e66cb7be062d2bb	not-for-merge	'refs/pull/126/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0bb49e72e69d70c694236379968a033555c0ba38	not-for-merge	'refs/pull/127/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+53a93096ef5e23b8b59507ffb3b032d2aa73ebb5	not-for-merge	'refs/pull/128/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4e21e8d86dec10054cce85489878149f3ba18441	not-for-merge	'refs/pull/131/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ab89d325ede73d698273ac576b39f5a832116226	not-for-merge	'refs/pull/134/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e120082d07a0ddd40c1c3d30aa57feefee4c7f5d	not-for-merge	'refs/pull/135/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8b0e0f886de39faa365f6ee60e7257e0d2900cb6	not-for-merge	'refs/pull/136/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a0b2a01b544642022be9b2dea5a1a0f3f37e877c	not-for-merge	'refs/pull/137/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a3b969b3e35e922628a096e48c407e4299f291e6	not-for-merge	'refs/pull/138/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+783d5b8061ca87b30ecd6e2997e68b12c5f2a776	not-for-merge	'refs/pull/139/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+85b234cef59418efe4dab40ff8cee263112368f2	not-for-merge	'refs/pull/14/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+51b7ddf6ad9c2e42b375ed1d2981cab2dae6e3c0	not-for-merge	'refs/pull/140/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6ca08ef5a0ab6f1222cb206f5584499f630edd7e	not-for-merge	'refs/pull/141/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9b745451edea833802b84263df657c221e651898	not-for-merge	'refs/pull/142/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8278409cce0f3eb99ab3802b62ac50870bb8fd60	not-for-merge	'refs/pull/143/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+773b2390d5f8acd1a35416e77ba11dbf08d74997	not-for-merge	'refs/pull/144/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+96745359c01ad72db9c1cfba6fc1391754f8a237	not-for-merge	'refs/pull/145/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+87594e9991b8f312b0d01a903edfbc926db9adcd	not-for-merge	'refs/pull/146/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+831a69d7c53e633a8cee9e6b9f4024529d5cd4b1	not-for-merge	'refs/pull/147/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ee48fd98bd7fde9ed86c228cee2b93d98f2c515e	not-for-merge	'refs/pull/148/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+64276393c788732cc3b55890a04e4bc2b4e4ac51	not-for-merge	'refs/pull/149/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+121b632848e53efc17c1f0c32a07ea0dfc913245	not-for-merge	'refs/pull/150/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+537bce4b900d1c39df36793dc4ac0b46e1a385c5	not-for-merge	'refs/pull/151/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2d62f461abd35f6c57e65cc919d647be269485d2	not-for-merge	'refs/pull/152/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e47506743e3456adbcc725c08bcc0fd26bfd0c38	not-for-merge	'refs/pull/153/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+36a9cc6488d7e161c8e49b16243e23778c6fcb14	not-for-merge	'refs/pull/154/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3275cb5a83130449c2c13f72cdac19f47f58f94b	not-for-merge	'refs/pull/155/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+72fa7d252e16b97b9275396be595820b9e6617b2	not-for-merge	'refs/pull/156/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d8261914e3296acc0f99f569a78017934ed351e7	not-for-merge	'refs/pull/157/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+60742900f1651ab34ec2ce1acf8640587a3cee07	not-for-merge	'refs/pull/158/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0d90c2f4b80c5b58da7c85fa47f9ec222924cb7a	not-for-merge	'refs/pull/159/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7a0f72ad5b272b75811f47e8371177683dbeca83	not-for-merge	'refs/pull/16/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a79e856eed62a9652275143ccb065a55a07ec7af	not-for-merge	'refs/pull/160/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b21b4961040bb74188fc54e9367fd0ad1e84636e	not-for-merge	'refs/pull/161/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ce9a8005a7a90081085e9445c051d08ca73aaa90	not-for-merge	'refs/pull/162/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7972f9ebd1d5432f362f4593281d9083edcef32d	not-for-merge	'refs/pull/163/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fe6ae06f9daeaf53a501713d57283b84cfdd57d7	not-for-merge	'refs/pull/164/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bdbfe58becabeae66604ae00139df502b58cc668	not-for-merge	'refs/pull/165/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e007a7cac886d25c57d97cb3a6fe7687208c3903	not-for-merge	'refs/pull/166/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4fef60fabb858560e01be171392b540cf3fdcfed	not-for-merge	'refs/pull/167/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+11ea9405f0e8246417d17eaa3cd34a984df0ca44	not-for-merge	'refs/pull/168/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+70034ad1d03a3896a664af61e1b12b22955ffcc2	not-for-merge	'refs/pull/169/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+15e84294425ed0b02cae5162de483893da6e2e30	not-for-merge	'refs/pull/17/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0bc4df37ca034564056aee1f6f89d36b8a52e8c6	not-for-merge	'refs/pull/170/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6dd6923bbf2f5914ba845e5afa92ebed8651e6dd	not-for-merge	'refs/pull/171/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8b7efb86869002c711c2fae3d08ced5f0bc217e7	not-for-merge	'refs/pull/172/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+14218922d96154ab52d9da22906968d825dc65c7	not-for-merge	'refs/pull/173/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+22e8ee5f25fcf549b4de83dab78717f9b1019d3e	not-for-merge	'refs/pull/174/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c8ce8a509659f1887c0aabb5b9726bb042fb7394	not-for-merge	'refs/pull/175/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b8d1d578d326f0099d516532e9c3a0d601cbc8f7	not-for-merge	'refs/pull/176/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f019c4437225f82ca24a8c88e9b9fe754098dfbd	not-for-merge	'refs/pull/177/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b3d2a0d24774044b366477c655e43a1216b50d38	not-for-merge	'refs/pull/178/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7f1e262df6e8e6c8dc530b3ebfd4260f6588f7ba	not-for-merge	'refs/pull/179/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cf5e54162e130d10c70f7ee2a39388f8dfef8b66	not-for-merge	'refs/pull/18/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+02a8e4eebe0b38821e61aedd55299a9706e4770e	not-for-merge	'refs/pull/180/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f7b2895f810060d84a8938f6a815371714f7c8a	not-for-merge	'refs/pull/183/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5ca23c3993eebe5382ac86c9dfe6aa05b98fc988	not-for-merge	'refs/pull/184/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0c6a3ada1b5c983e317e56bdb6f49c069a38350b	not-for-merge	'refs/pull/185/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cbbfc1c0bd6d45ef96d96c83d61f1ebc97a1b99f	not-for-merge	'refs/pull/186/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+68d9ded4c8e3f795ffa66730ecd39b0259f6c14b	not-for-merge	'refs/pull/187/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0306d8386f3d6d04d8849d8c667a2510e478452d	not-for-merge	'refs/pull/188/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9fbf8e56c792ffee1809f5a74e954e717c738dcb	not-for-merge	'refs/pull/189/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+042a702b2584aef637c61c95c3fbc47e1ba8c7c4	not-for-merge	'refs/pull/19/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e3fe10f106b73e8787792ba2c8c329d4ab070aad	not-for-merge	'refs/pull/190/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d90f1acd28052f3d5436712455555212d3be6c36	not-for-merge	'refs/pull/191/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+34326d69a96baeef1308ae011d714a30e5012e3a	not-for-merge	'refs/pull/192/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2a1449629f33c0195f935e5187ae590f22eb5761	not-for-merge	'refs/pull/193/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5561ff6bb1ef739f41e9d2e31e7824c3f401bbba	not-for-merge	'refs/pull/194/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2fa735370bbdb67c97a58579a1bfdf69fc063a3b	not-for-merge	'refs/pull/196/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+36ebe28b7839b13448916847c35e6126a9f583f2	not-for-merge	'refs/pull/197/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c32ad1f229c701af837a670b6be8bc236895eabd	not-for-merge	'refs/pull/199/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+969c5c199eeeeed55fb1b8e4a1385991e825bd0a	not-for-merge	'refs/pull/2/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+853fd4b8a87fd521ecdf7414b1824d6299576bd6	not-for-merge	'refs/pull/201/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6c3e954733fe5f601c8aa014222260e00a550ca0	not-for-merge	'refs/pull/203/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7e42228c3af5b0cb3c839036006f9c2e2c3765e1	not-for-merge	'refs/pull/204/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f406c72c9c5ee9bf1e85c61af11faebcd5548440	not-for-merge	'refs/pull/205/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d356c96a3f8ede3f661de7b7cfbbfe91300a542a	not-for-merge	'refs/pull/210/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a4b542d72d4f7b25a7c2586c6127abc1a35c3499	not-for-merge	'refs/pull/211/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b0d68582af24c5d9cbc6b0e76b4187e74ca61964	not-for-merge	'refs/pull/212/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cbeec177bd95fd74a8d8061314882233ec5b43f5	not-for-merge	'refs/pull/213/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+77171bc076f75fce7ca20dddcd86200a627fb51d	not-for-merge	'refs/pull/214/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+296e51d07662a97d7f2530ff1db1843ff4a34cd1	not-for-merge	'refs/pull/216/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ac371fbfa11b9d63e20ac6ac787eb854f734e9cc	not-for-merge	'refs/pull/217/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f1cf84644bc97244891cf9de67ba06daef622eff	not-for-merge	'refs/pull/218/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4e7fbd1dd421be48801be8143b6ae201b5201f47	not-for-merge	'refs/pull/22/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+60a4058f9c9564011c583aecfa86334697802076	not-for-merge	'refs/pull/220/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2e6c4358bbcf678bb7c12b79a6f278657be2e028	not-for-merge	'refs/pull/221/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b2a097574dfd1b897f3a99585446958854e15d6b	not-for-merge	'refs/pull/222/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d9a38ffd095f7fa1d8a6b61aa74b5fe3973cae09	not-for-merge	'refs/pull/223/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+29d9f49259fbb8079ee6c2cc241cbb36ceaa945d	not-for-merge	'refs/pull/224/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+886d11a6e202d37522f9e4c0bf933e7aa059a7dc	not-for-merge	'refs/pull/225/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+56f888ecb94c25e73330399cf14dd74173c664ac	not-for-merge	'refs/pull/226/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9d93e5092a2d48ddaec6b3ff8aad36c165dc0bee	not-for-merge	'refs/pull/227/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0ffc9eb278fd41592b6db95c067d30caeedbc41d	not-for-merge	'refs/pull/228/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ef339ab482ccfad5bd26643884c32c21910ec382	not-for-merge	'refs/pull/229/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d4c8d5693c4b76aa3e8524763cad833c542b4936	not-for-merge	'refs/pull/230/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6767c69171c326406c3aa23d57e25af39df76cc7	not-for-merge	'refs/pull/231/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b5ad62b4b7333abe596d89e3675683ad9d517fa2	not-for-merge	'refs/pull/232/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f139f9aa60ecbbcb66a3f3893d019417138cfb95	not-for-merge	'refs/pull/233/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+12961d5f19abaaaa99670dfe52cbdb6a18d1be2e	not-for-merge	'refs/pull/234/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a83b5789b6439a7dc9001414a139cb0a20eb61e2	not-for-merge	'refs/pull/235/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f7814fb224d261a8eb8719f3d0fdbd1635148a0	not-for-merge	'refs/pull/236/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1c46b70ad073fb3645061453c560a43c3c015af0	not-for-merge	'refs/pull/237/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+45950a513d32856708c4fab84aa7bda8ad130825	not-for-merge	'refs/pull/238/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2bc4567c0ec4be5f1ee8170d9a1a44f62f305cee	not-for-merge	'refs/pull/239/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+672cb70a31fc3e02fccdfaf24c2f35d35c3d2af9	not-for-merge	'refs/pull/24/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2881cc87440bb18e1362f04ff9714d7ea336aa7b	not-for-merge	'refs/pull/240/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+365e2aa03c0ca6a0a91c90487a81aebb3bd98e6d	not-for-merge	'refs/pull/241/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9888f1811fef0c057a75b6accfaf260e42e271b8	not-for-merge	'refs/pull/242/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5b1c2f352e0bc57970383b5ac8e8fac7c0623f14	not-for-merge	'refs/pull/243/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cd4d7bbc7b598ea6bc06cd3fe6f428d16e794b02	not-for-merge	'refs/pull/244/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+55826cae71b8b6c43bb130ef2fbefcb73737db90	not-for-merge	'refs/pull/245/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cfc4170668cfb7c31b458a66242eff45b0ee1494	not-for-merge	'refs/pull/246/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2d35278f2bfd98369d54e48fe4ccd9dc541a931f	not-for-merge	'refs/pull/247/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6c3febba14556da96928632e1e9fb018563825da	not-for-merge	'refs/pull/248/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9799d614408b9718ee22c413075c7bd6c45797d9	not-for-merge	'refs/pull/249/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+672cb70a31fc3e02fccdfaf24c2f35d35c3d2af9	not-for-merge	'refs/pull/25/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a28a45057d90f32834552dd7480bad30f98a6125	not-for-merge	'refs/pull/250/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f1854ebb2818f269a59482aa375e511dfaace8b6	not-for-merge	'refs/pull/252/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+be7b37cfbd72a24bfaf4f00963a38aeceb0271a6	not-for-merge	'refs/pull/253/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+45b116ccbf083139b83f998d7b2176d24a95bde6	not-for-merge	'refs/pull/254/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b6bc4ed3e516ac26240d5e02b3d0275ac2eb152b	not-for-merge	'refs/pull/255/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+09b19a4602ac4ed7a399c8a61d86b5647d5b1154	not-for-merge	'refs/pull/256/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+dc258aa20ca5990c8eb7441b952b832dafb2586a	not-for-merge	'refs/pull/257/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7363b81b3a204167df42b50ed394a53d5b6e0429	not-for-merge	'refs/pull/258/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8f834f0867f30305d45517927c80338c92db2563	not-for-merge	'refs/pull/259/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e1317edb57a59f143be315a472bb2f84b4afd3ab	not-for-merge	'refs/pull/26/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6f1e640ef037cffa9801df8a42d09e12c2e2c8a5	not-for-merge	'refs/pull/26/merge' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8f834f0867f30305d45517927c80338c92db2563	not-for-merge	'refs/pull/260/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9643341fc15c0b54751094482d29be06e329a90f	not-for-merge	'refs/pull/261/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c4e21a9e3fcc5cabd2fb9f11e3ab64c992224a79	not-for-merge	'refs/pull/262/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+57d425827b2b71d85fe3ae0645a8c0485a6853e4	not-for-merge	'refs/pull/263/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cbd5e9051c5b680f84c9033c2c7cdfa0dd8ce302	not-for-merge	'refs/pull/264/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3bd35871d32effd0ed43c71e401aa2310d0c0180	not-for-merge	'refs/pull/265/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a352fbf69bd83ffa8af7034a80949c5049f6c947	not-for-merge	'refs/pull/266/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+95739a885a3efc64a8c37dbc0407f4e40944d51c	not-for-merge	'refs/pull/267/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+68939160df0cfaf45522b81a7dee86f81e942aee	not-for-merge	'refs/pull/268/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9bca40c8a5a07cec6513d8d06e7233f678706aa0	not-for-merge	'refs/pull/269/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1f5c2b400790f8cd014141db5db4fe9a6e0624c8	not-for-merge	'refs/pull/27/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6586ad7f0c8abb6fd2fc97c62ab9fd8b94866fb0	not-for-merge	'refs/pull/270/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9fccc3e13ed166915a323f81e42f46f8573c9d68	not-for-merge	'refs/pull/271/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+604d0367708ecd5c05ffba8c2dbe03e12de33ce7	not-for-merge	'refs/pull/272/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5d45473f26a6743f7468f5444cee244d012e308d	not-for-merge	'refs/pull/273/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+de2d57e7a1151ef12866f3eebe04c2b6b7685469	not-for-merge	'refs/pull/274/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c0176778a7867a7d19212a9f0b7eaeb9c688176e	not-for-merge	'refs/pull/275/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+625d447b275886ccf4f1f215fa69a7fa48a87784	not-for-merge	'refs/pull/276/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+dcfdca3816cb1f2061d5c1f78dd8a207f45f2ee1	not-for-merge	'refs/pull/277/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e1a9eab0281e20f8a123ffdc885ab4db7fc14a6e	not-for-merge	'refs/pull/278/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+47398b6e3bfd6c4ac044b580863c48ac38bdf8d3	not-for-merge	'refs/pull/279/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+39de7f2ccd680581a71f8b25c48523ba1dcf4b39	not-for-merge	'refs/pull/28/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+69d6b0db365334a008f0f8bc1557eed4f3be40e4	not-for-merge	'refs/pull/280/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c3853f93a5d656c1b5b5c8924a2e677e633c7c64	not-for-merge	'refs/pull/281/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5513aaa17dbf0ced9083cd5a7cba1990b6df8bd3	not-for-merge	'refs/pull/282/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+888f219a77dbed5ef64e064beccb16c3a2055041	not-for-merge	'refs/pull/283/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f6f8fdfe886d98c6186574fde590e30688d756b6	not-for-merge	'refs/pull/284/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ba29e2eedf92b3c085b49a7f930ed243bcaf06ef	not-for-merge	'refs/pull/285/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+dc34c0fc0ace8eb44c87fc645b4cc558fb843e05	not-for-merge	'refs/pull/286/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a6c182a3c35380ad272cac9b38d073ebf8616379	not-for-merge	'refs/pull/287/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+04cdf8c9dcfa8936c2ab0e95969683bd3ec9c53c	not-for-merge	'refs/pull/288/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+feddf8344d8e9818d62cf2cd296001e6053b9f4f	not-for-merge	'refs/pull/289/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1ac419101ef5a81b7a69df4c7d7ef3db1c8860a4	not-for-merge	'refs/pull/29/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c1c80183a81d55c82fbbdd31b4e2a2d4e04a36aa	not-for-merge	'refs/pull/290/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c6384a4a4e4971b40353f165c3ce5d0620c2ecb4	not-for-merge	'refs/pull/291/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c879aedc9a623d045f769816ef956e038fffd32b	not-for-merge	'refs/pull/292/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+28ff9a5cb4d439b5f90b8fe2c9f29a95503e5202	not-for-merge	'refs/pull/293/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5a25f1c65fbfa31954633a5178de73dada84e2e1	not-for-merge	'refs/pull/294/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+52d49298cd9390ffc72fee00b244c6639e8d64ff	not-for-merge	'refs/pull/295/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c812233de621e71ddf2a4164b84492a6620975c3	not-for-merge	'refs/pull/296/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3bc6fa217d8536f9ef1b3b40f754b3d2cf001e7c	not-for-merge	'refs/pull/3/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4a0990db3a64ef7a3add26e8e1ca1d5ebe89878e	not-for-merge	'refs/pull/301/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8c187d116eea8da59c0822623e4abb1a07fab9c3	not-for-merge	'refs/pull/302/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e7cefe2e295e3d3373d3c02670f127c8e65e8b36	not-for-merge	'refs/pull/303/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0b3801d938209d29aa8a0447131fbea974fca035	not-for-merge	'refs/pull/304/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e8a6e8e52fbdd770a906ae6533e7177359f82059	not-for-merge	'refs/pull/306/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ac605a837975b1ee79d87465eb160021f2d46fde	not-for-merge	'refs/pull/307/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b00be8f5c121460a9d2858143d7476db5152aea5	not-for-merge	'refs/pull/308/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e6dcc43dbdefb20112c0b534e866968f44f9dea9	not-for-merge	'refs/pull/309/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5df6af3368518542b3d7bfe9e632425ebb7da897	not-for-merge	'refs/pull/31/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+af829cc5020ecd88ba00aac23bc572f23dc25d9d	not-for-merge	'refs/pull/310/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f498b5349c3f5c4504d6e651a8ba98b0a057e22f	not-for-merge	'refs/pull/311/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ab697e51633b35b17d992206924ea1f4b82cf932	not-for-merge	'refs/pull/312/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+93c57d353e18974e3a001abdbc6332084e366ce4	not-for-merge	'refs/pull/313/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e3dbfca99990cb8f96e72bf1faff24a4bdb02afa	not-for-merge	'refs/pull/314/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+885a7548fc977604e5b859be7e4a4171c67744e6	not-for-merge	'refs/pull/315/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+34c744738e63d51e5ca470cb0eb77b9bbe32b7b6	not-for-merge	'refs/pull/318/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f9ad09d6449a63c8578af5b7582ce9c77bee6c7c	not-for-merge	'refs/pull/319/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f9457df4e46df49db27ecc3c0eccdb90b05b84a	not-for-merge	'refs/pull/320/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d4099ba82d3228dd304686ef3f6556ce78e42892	not-for-merge	'refs/pull/321/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+74878f59f02b56aafa580fb84138d3585259e593	not-for-merge	'refs/pull/323/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+03941285e8a525d268dc503de5c62a70b4de2cd4	not-for-merge	'refs/pull/324/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3dcee10450e9452dd5f8365d26c8007e5ec330cb	not-for-merge	'refs/pull/326/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a351a3b9c79336f8926ccaa93d93a924e941dbd7	not-for-merge	'refs/pull/327/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f9a57af33a883e3e99f560e0e99c0237f54861c	not-for-merge	'refs/pull/33/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8b031597e5c1e7c9b2880d3c86b0a8ff4b08938c	not-for-merge	'refs/pull/331/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+983670153e5160c858c72df4898032a6ef487e24	not-for-merge	'refs/pull/332/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fef1628c221f57a125fee2e383785baa2966e69b	not-for-merge	'refs/pull/333/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c763ad1daf4a5af843363bde63c189490481a4f8	not-for-merge	'refs/pull/334/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9406202eda27276739b45662c11d4152db4c76b4	not-for-merge	'refs/pull/338/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0e24b9a13900bb252ee884355209531733879c51	not-for-merge	'refs/pull/339/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+756512dad6c38c549d6e6f2b9a1d605cb7f979d8	not-for-merge	'refs/pull/34/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+303c11e9746bfe7091d91f84b2fe640edf8e92b9	not-for-merge	'refs/pull/340/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+41221bbbd83ef21f1df40bf178e89bee332420ea	not-for-merge	'refs/pull/342/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3188a4532ed2495a46daaa291e5d849ff148a43f	not-for-merge	'refs/pull/342/merge' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6983b6f955d7a69b993fcec5df7adb3589f0520c	not-for-merge	'refs/pull/343/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+70a6856b988daaad943dc365b6a9be9a87a43ca3	not-for-merge	'refs/pull/343/merge' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b3d36a7634957da81c549505f4e2b4e273a6f48c	not-for-merge	'refs/pull/344/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2ed9bcd0038e104490e2a07bf3f7156a85727316	not-for-merge	'refs/pull/345/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+924bfd8fb565d6daa958d40e3302367bf69276d8	not-for-merge	'refs/pull/347/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a02678c992500c48228ba762b123828722dbfa95	not-for-merge	'refs/pull/348/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a2dc15698673213889571fd7464cb24163a90570	not-for-merge	'refs/pull/349/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ca4a492110123ba61931db43fb769386972c2ba1	not-for-merge	'refs/pull/350/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8f22dc04dda5a544a0e0e2d71a7eecb862345051	not-for-merge	'refs/pull/351/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f36d80e2f03f8c80b28f66ac715550be563b75a9	not-for-merge	'refs/pull/352/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3c95c429c77cef20c3e18267278c80a9151f0637	not-for-merge	'refs/pull/353/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+309120f45bc4d10dfbe4a398afd0b834a6a86c96	not-for-merge	'refs/pull/354/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6785a00c00ceda3e67163f6d2446a183df20fc75	not-for-merge	'refs/pull/355/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8f990ef33506e8228c218313ac26a16b674faa4e	not-for-merge	'refs/pull/356/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5e654b641bfed9c6fc5a8940b37fb96e76de08e2	not-for-merge	'refs/pull/357/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4cfe12b2d10e3e22ad026dffb0aa25aa03345aa8	not-for-merge	'refs/pull/358/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6abba0e235cc935ae73901902b23fe55f39c8cea	not-for-merge	'refs/pull/362/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9d21c64d06d79b87f7d315f4ad94cbdb6744c196	not-for-merge	'refs/pull/363/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+410819f3c7c427502d471663ec03471acb812ddb	not-for-merge	'refs/pull/364/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5e85230ec64e1709b446e4d964d23e4d44672774	not-for-merge	'refs/pull/365/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ec07898f6961f37272c9219c61c70163d703e059	not-for-merge	'refs/pull/366/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d04beae9dc60f4e5fbe204f7ad869f23e99f48f9	not-for-merge	'refs/pull/367/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8086189de439a2f318430884d06e760eed685a70	not-for-merge	'refs/pull/368/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b3936b88cd8adf3c4db19c79d9c50de9cf386428	not-for-merge	'refs/pull/369/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+406e42da9e7564c7eb801776b65e18952d5e7428	not-for-merge	'refs/pull/37/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9fe28cdc09af65b3dc364d4a731acbd095e2f10f	not-for-merge	'refs/pull/370/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+982b80a8db8be74805209504f9702c92d1d5f0e7	not-for-merge	'refs/pull/371/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7e531324f78a68d8d168eb82d9542958f346dfde	not-for-merge	'refs/pull/372/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f1f1f0bc0ec3488916e09137d506283000d4f47b	not-for-merge	'refs/pull/373/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a153579e565cddb33a531446959f9eca655300ce	not-for-merge	'refs/pull/374/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+265dfd01f0a4a7bd85937fb1a290c0cbd1acb9b5	not-for-merge	'refs/pull/375/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9dcee8fcec4fd0f33417a7c43e272177c7f98859	not-for-merge	'refs/pull/377/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+40d4f808f51afa388d0f688249776da97ae89f4d	not-for-merge	'refs/pull/378/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b731f1c6342e44dd38c6a9238cbb175c287f52e8	not-for-merge	'refs/pull/379/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0b4e20a372f407385fd0a2a42ef401b61348fa24	not-for-merge	'refs/pull/38/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+52eadd1bb8e3d25aa30e346f23393ac9a8eb5955	not-for-merge	'refs/pull/380/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9b178448b416ff1f353769f2421a143db49955a3	not-for-merge	'refs/pull/381/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+861bafb8adcf98f6f5fb0ebfa36051a6d963b8c6	not-for-merge	'refs/pull/382/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b22043722bbcaee9fa57870e3376a17aca4b47c1	not-for-merge	'refs/pull/384/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cad659bc7dec224db1e025ed2d073b9f6feb1b67	not-for-merge	'refs/pull/385/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fa787ef7b384b1059f77bfd8bba4c813db042dae	not-for-merge	'refs/pull/386/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0b3196afb08feee810ac176f5bbf908b7c08bdd0	not-for-merge	'refs/pull/387/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3d5c716ab6fc4963e41ebce1583eb8c1e8672213	not-for-merge	'refs/pull/388/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6bb4efe1f331112ed4fa06c9463cbac4c21d16a0	not-for-merge	'refs/pull/389/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9537eddf747c05b3e2d447a56a3d2d344f82bc94	not-for-merge	'refs/pull/39/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+43349a11ddf5770b44ff884c8834e88e15234c91	not-for-merge	'refs/pull/390/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+464ee2e92ab67da1da35005679f0dc45408a10cf	not-for-merge	'refs/pull/391/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+496c42eb026b84b44a6661a7274d1ce8d9eeaa51	not-for-merge	'refs/pull/392/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1a02aa54b88b27902a076c8704a1ba291491367c	not-for-merge	'refs/pull/393/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c29e3fb0efc291b5dcc9e5c5fafca9a119c420db	not-for-merge	'refs/pull/394/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+077ecc8d54a0eea8b6a567f80ac8136e78609646	not-for-merge	'refs/pull/398/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1ade8b2107e6e9c16d037a65a2c109ef2e4fd8a5	not-for-merge	'refs/pull/399/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0a101d6fba0aa6f7d797473d42bb8ffea497339d	not-for-merge	'refs/pull/4/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+56d34f4756e21faba741f7602aa5b1aaf36743b2	not-for-merge	'refs/pull/40/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d2086d790a141e700f615e68a947608024c09cb2	not-for-merge	'refs/pull/400/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6c7b9745684b2f0b828f7f283f1590ac5ae1860c	not-for-merge	'refs/pull/401/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+95ff4a47adfa3d17f2f51aea42e45204ad4940db	not-for-merge	'refs/pull/402/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+29991a89f20415d0ae908a9652281511a86585b0	not-for-merge	'refs/pull/403/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+73cbb9ee9f64a245d4ae8d5fec552f4c18088498	not-for-merge	'refs/pull/404/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a0110aefcb090d367a63cabf7f02062824bedd39	not-for-merge	'refs/pull/405/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f699c55b36908a2b30434a0c961a621de154f4d3	not-for-merge	'refs/pull/406/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+79720eec715b720b35849146eb83a6af59733181	not-for-merge	'refs/pull/407/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cb6abcc5b4e8f200ab62743e72cb6b276f1ac184	not-for-merge	'refs/pull/408/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ae63d4e60fb5a4a53129b3a774f37334ca40d4e3	not-for-merge	'refs/pull/409/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b3f389253878721a7e2e1812f261cf1cd79ea850	not-for-merge	'refs/pull/41/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+95366971c929efdb05448d3b13c0fc70a0fb1c9a	not-for-merge	'refs/pull/410/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1ecf6f7c927f4aaebebbfbb969d91b1d770f50d3	not-for-merge	'refs/pull/411/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a78489396bf8eb3cb061b356983c5ac08fc674ac	not-for-merge	'refs/pull/412/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+44aec69a3db7bbff83dd24acebe815da915f6bb2	not-for-merge	'refs/pull/413/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c293d1a20c5d222c51285fb1eea985e05ab5365b	not-for-merge	'refs/pull/414/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d429070db6ade88af4cf7eed386fa1560f8095b3	not-for-merge	'refs/pull/415/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+15637587abbe51221c2fb0b67363f505b0e477f2	not-for-merge	'refs/pull/416/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+60476ed0ae497158a55aac6ad04631fe3f89ea14	not-for-merge	'refs/pull/417/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+71c77db0200c64e2ff5c8762af158bf689670a3b	not-for-merge	'refs/pull/418/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5696aec5bc92d7bcad20f7314ac89737571f43b5	not-for-merge	'refs/pull/419/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+dfb3abbf849a09cfe773808ee3f50ad551994819	not-for-merge	'refs/pull/420/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eb41e1f9b18274dd14c2e4f7a088281b6a689c94	not-for-merge	'refs/pull/421/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d8cac16daab6e8970e95da1c57eb61d39eedd9e8	not-for-merge	'refs/pull/422/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+478143c6dac30bba39fc44607c7dfbccc9df6ff8	not-for-merge	'refs/pull/423/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cc338490da891885c2fc24531065853a225f9830	not-for-merge	'refs/pull/424/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a7a79ace8bd176b0fd189ae7a93bb04cb7b5d533	not-for-merge	'refs/pull/425/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+90a39d59adf3648c9cea86b50105559bfd999b65	not-for-merge	'refs/pull/426/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c4f9795e67bae8677bf0f5bf1c075841ab91a611	not-for-merge	'refs/pull/427/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4c13e1b425607fb73ba7c1fea647f8ae51b9fae3	not-for-merge	'refs/pull/428/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+37f6800079524dd78a0c42015fd76b5aa974f73e	not-for-merge	'refs/pull/429/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+672ae94977cd73590ba0e16ca25da3a8f55e2e36	not-for-merge	'refs/pull/43/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ecc13501ece3d8967987d4b35723b46bf517c97b	not-for-merge	'refs/pull/430/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cfe9974d946ed8982c5c42423a50a4f3a6065714	not-for-merge	'refs/pull/431/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a97139e674bbc936c52549e9069e0e12cbb936a1	not-for-merge	'refs/pull/432/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ccf2e7912118934a5790fb49c88928dcb2e071e1	not-for-merge	'refs/pull/433/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8aa27e85277159ad3da5b62ecdc926c618a38a57	not-for-merge	'refs/pull/435/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cd04f64e75aeac27e8923ff243d7eeb821e2c270	not-for-merge	'refs/pull/436/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4e0fbe3d829179bc4e20fd42f4c4bb58351465ab	not-for-merge	'refs/pull/437/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a7063acca5fde9d0c3c515d01c3d577854b7d4b9	not-for-merge	'refs/pull/438/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+77ae163c868c02cb8d68de749afce6557208cde4	not-for-merge	'refs/pull/439/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+74b54286d240dbe7a93e267127937f328ac88bd3	not-for-merge	'refs/pull/44/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9a7cc3e75ee7dc40966abf3c6792c882533717a2	not-for-merge	'refs/pull/440/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1f11e04d4880d201b52d9cf93e47923dd8b65f8e	not-for-merge	'refs/pull/441/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eec3fce926bb6fb18b926def941d1a6fb1eca59a	not-for-merge	'refs/pull/442/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+07b7efec963007678dcb02ef382ca5dc3b7ceed1	not-for-merge	'refs/pull/443/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+28c26c07c58079c90868369a57180e6deb4cbcd4	not-for-merge	'refs/pull/444/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+12f500503138b870d36926b9df99001f5998c27f	not-for-merge	'refs/pull/445/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a2e404e32eccc2dc67a517f922948d4cc8e166b6	not-for-merge	'refs/pull/448/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+699a51471bf881118649d8c4f5c4323baf6dc293	not-for-merge	'refs/pull/449/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+66ddd18917dab8972b29b1a89bff7641e5866279	not-for-merge	'refs/pull/45/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+37d6ca8626068b30daa48e021671295c66f586a4	not-for-merge	'refs/pull/450/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1a2a1d63157b848a5a1866bde1fc4fddd941095a	not-for-merge	'refs/pull/451/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7a95d695fe0b5034264ff1d6bdbd54c6f5294224	not-for-merge	'refs/pull/452/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3d30eec3ab75c89b436e87b2bbf78b97ea85953a	not-for-merge	'refs/pull/453/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4714c38dfd8a1d5999e703e8f203933e171a430a	not-for-merge	'refs/pull/454/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c32549ae45aa1b1d57e4cb4597c7afb8453c141d	not-for-merge	'refs/pull/455/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+966988f282f0531920cd04252002a120afcb78eb	not-for-merge	'refs/pull/456/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b2b11237859ccc5ae3a380fb7049aed1b071e539	not-for-merge	'refs/pull/458/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+051aef84d29417319332b720b3883ac4bffc0503	not-for-merge	'refs/pull/459/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7dae01aa09eacd2a52074406709d57b9b2652919	not-for-merge	'refs/pull/46/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b046c5de1941fd12c6bfd55fd8891dd51eab06ae	not-for-merge	'refs/pull/460/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7a952ad635fd85a6df41acaef6e05c40530157b1	not-for-merge	'refs/pull/461/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+32fd024a19c88f9a3142f997dbf0f7384a72bbe8	not-for-merge	'refs/pull/462/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d8cc961504ba0eeeb0811b02d97d24c5233cc04	not-for-merge	'refs/pull/463/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a7f112cf3460ec54e75606f7f18fa301f78592a9	not-for-merge	'refs/pull/464/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bbec41fb3f4769739b6d203a4e5b1b78a59a4d76	not-for-merge	'refs/pull/465/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+783e7fda1f0b837763c230fd240a8a62dfe720dd	not-for-merge	'refs/pull/466/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+146539856b63829fe964c54a47b9f34474360922	not-for-merge	'refs/pull/467/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3581a2b4305917d7a514b1bbf90bca914ca3ab57	not-for-merge	'refs/pull/468/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f1bad12d697f88ff5052972b6fe7a756710f2943	not-for-merge	'refs/pull/469/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+602aaab97246bceb8e183e76d8db6a701be5554a	not-for-merge	'refs/pull/470/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d51495ca5f64d31b54209f0668e8543a0d64cee	not-for-merge	'refs/pull/472/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e9a8f40f2f246c307d0fe72215ddecdfe7b60d85	not-for-merge	'refs/pull/473/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0702f736d9efbc6c20a22343abe870706d9adbac	not-for-merge	'refs/pull/474/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d7c7c3aa3a4b732b14b87c4ab92d1cd9999588d8	not-for-merge	'refs/pull/475/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e6cdc8d6b8ece001860e5e3c41173287f3d127dc	not-for-merge	'refs/pull/476/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5ccf7c63ecd7ff528db07039d9f53fdd93dddb6f	not-for-merge	'refs/pull/477/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+988aa503305722741b44918df5e5c4cf93388023	not-for-merge	'refs/pull/478/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6e4b8c297cab24f14c2956255d472ca8204ad485	not-for-merge	'refs/pull/479/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+01bbc13974dfa2f289d04746249a6ad85b368639	not-for-merge	'refs/pull/480/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4345d275cd06b32538d456542eca3e40c746850d	not-for-merge	'refs/pull/481/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f087df47721708144f238151406fd59b9cdbad2d	not-for-merge	'refs/pull/482/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a91d64be6d40c13eccbb2986331491d55e7e09e2	not-for-merge	'refs/pull/484/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fc99cdc72083f793fd34fffb7e694cc9fdbcd4d5	not-for-merge	'refs/pull/485/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bceace45e771e831479ce73d45ffee8c16f4d9d9	not-for-merge	'refs/pull/486/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a4ca8182b94b66ad39e36b0180deb1e0a6b0a0de	not-for-merge	'refs/pull/487/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ed8f50c9623a6cecc7fd90392dfb69a8def47034	not-for-merge	'refs/pull/488/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fce59445eca86c7ceac7bd0f0275ed9fc4c6949a	not-for-merge	'refs/pull/489/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c870c32c9d64cb16e73cbd9bec382ab1eb5b98c5	not-for-merge	'refs/pull/49/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8d0c867fed7ee4371b635238d2f6dc529638b921	not-for-merge	'refs/pull/490/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+58596144ddad8ca6178b7933dfbd3f80f5114c4c	not-for-merge	'refs/pull/491/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ccca558c71ddc1832a4d27636572798e2d6c993d	not-for-merge	'refs/pull/492/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+18197e591a01d2909ba8118351d2ac46e22080c8	not-for-merge	'refs/pull/493/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ef303f6cf5ab2ff34b5053b8b18d328b8d34c47f	not-for-merge	'refs/pull/494/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e3e3651da395a0f84cc96c930e9ba8205557cdcb	not-for-merge	'refs/pull/495/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8b289c3d4c44f977153618cb1c44c0ea89c6ed82	not-for-merge	'refs/pull/496/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4cae03672d4764ea38ab1bf7d65501afc0285590	not-for-merge	'refs/pull/498/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5e3d3d0e84fda4249f43ecabbd579cbdc33d577f	not-for-merge	'refs/pull/499/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4c752eeb260bba31772513d71adb1144d1755bfc	not-for-merge	'refs/pull/5/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+56e501289c50d69098ea38bd7ff520529393c02d	not-for-merge	'refs/pull/50/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3424a58aeee16a6587b6dcf60991675453930a75	not-for-merge	'refs/pull/500/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fa39cf852d9798cec1c1ba257504f0f068a3c421	not-for-merge	'refs/pull/501/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bc4c5b7f95ea7d1d0d0c34ca4a032379088ed1ce	not-for-merge	'refs/pull/502/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+af3b159b3b12bf7c29b893bc6447a8714673c945	not-for-merge	'refs/pull/503/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+96e6e08f803d6366950c68d7a8787682f3951f13	not-for-merge	'refs/pull/504/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f0e3b0cb353fa973148afaca454c2fdb4fe9930	not-for-merge	'refs/pull/505/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ed1fe0ea198c465e381837782826c35f90458adc	not-for-merge	'refs/pull/506/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4db9c0879071d92d383abd21d6d6daeaae2503cb	not-for-merge	'refs/pull/507/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+00365e01859f9f63b7620dde16cb88656e99f424	not-for-merge	'refs/pull/508/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fbde7d4a25d9a1bbbbe276106b82f2ee09e250a0	not-for-merge	'refs/pull/509/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+41012d2ea38a8e032747d6b0b258f5fbb6c0f876	not-for-merge	'refs/pull/510/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6fd09d90822fed8d8b9841d544de6a88634c8261	not-for-merge	'refs/pull/511/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e47a0d713375f76b628c35ce521606f1ba97fefe	not-for-merge	'refs/pull/512/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3adce5ffff7006bfa82e2c34c480060800e0ef39	not-for-merge	'refs/pull/513/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a8cc9be36c6dc0449baaf8cb74bfcae0c34f8b01	not-for-merge	'refs/pull/514/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5896b91bc8446bf57b8b8b68a4694a5e7e150b36	not-for-merge	'refs/pull/515/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+414991286224295aa81074fba4c4b55082f28597	not-for-merge	'refs/pull/516/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f40362d3ee69847340ff457c3601530c9a77031f	not-for-merge	'refs/pull/517/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0a1cec32caa6ff537d60e6760e2d1f848ebb28fd	not-for-merge	'refs/pull/518/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9b7200e522b5700eef459e71ad9a4ce8f0cce2b6	not-for-merge	'refs/pull/519/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cd40622417a8e86c44492f9317f4ff0eccf6ecc8	not-for-merge	'refs/pull/520/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+92a7a43a61fef3563971f5d8afd5945aef45ab25	not-for-merge	'refs/pull/521/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bb1b7f4be0d92bb083fecbd0f2d656d3d0a18af0	not-for-merge	'refs/pull/523/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+503658569ee74dc25e372c2c9313a590e3e7bb0e	not-for-merge	'refs/pull/524/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9ae2421325a05d91d64e11baf1c3e02ab3b1b796	not-for-merge	'refs/pull/525/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+be1b1e454484faed0925a0ba7b3506282bf656ba	not-for-merge	'refs/pull/528/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a89b72651d96724551f3280f2e1b09b249381947	not-for-merge	'refs/pull/529/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3fd05444cb2e213a2a473289e58f4212249ca6d8	not-for-merge	'refs/pull/53/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+58e6772ae88d5a02e545c6da08c10abc95166793	not-for-merge	'refs/pull/531/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f3b44866a0ac98c422410eb2c26cc2f6de455678	not-for-merge	'refs/pull/532/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cf46a60cd28586509f611e3f03ea2c935185e473	not-for-merge	'refs/pull/533/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+868d48b2c17356af96c83e73c3d5ce6b5e312003	not-for-merge	'refs/pull/534/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9fda9aa6095233eca486e1f4e11385c454e58ecb	not-for-merge	'refs/pull/535/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3e488d927c956ca5b9ebcce8a46b66e82ca052a5	not-for-merge	'refs/pull/536/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c0149a319b1afb271c4df1efcfedeafeacd43b6d	not-for-merge	'refs/pull/537/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+18ffed7f046ad9d0feda643d3a02416518646789	not-for-merge	'refs/pull/538/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+580a5c80aaac1d03e5af562c7f0cc071a325a6a2	not-for-merge	'refs/pull/539/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+017fa53a43c40157a9513e8045a6ab6a4efbe70a	not-for-merge	'refs/pull/54/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5aa5b4f136266664d2860dd5bdacab106331000c	not-for-merge	'refs/pull/544/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+db033586bc29e31ffa58a1ba2f19b5c5bfa6b699	not-for-merge	'refs/pull/545/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3ddbfea3a283ce0a66e45d4183e1012faf94f1ba	not-for-merge	'refs/pull/546/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0f9ca20db92a200bdcd94e76ebad20cd10b2f131	not-for-merge	'refs/pull/547/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2e1a3cea25d2bdd5708b77592ae2bea6492c3878	not-for-merge	'refs/pull/548/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7cb85f737293c1316923ae77cb156a8d3b4412ec	not-for-merge	'refs/pull/549/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+07c88c1edf149b2e8818fb759c71f3a3050953be	not-for-merge	'refs/pull/55/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+285c67142a3e82c849ee5fab6175a144b697bb68	not-for-merge	'refs/pull/550/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6e9569fca3752ec3978b3bc7faf5b963a7b0a026	not-for-merge	'refs/pull/551/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+75b27b5322cbe042b9f8a2a9f2e568545a290734	not-for-merge	'refs/pull/552/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d03d5d31820b7e136184bc07c7178e86b83aa872	not-for-merge	'refs/pull/554/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+62990893856e149cd1bc1d9ffd6dc909eb0854f5	not-for-merge	'refs/pull/555/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fb55043f986ddcabf42673ebd048558f55bee155	not-for-merge	'refs/pull/556/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2046dd59eeed953afd19b9fee210e33841327368	not-for-merge	'refs/pull/557/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+69fb9810bea38cc7afb0cc055c1ee583746f4f1b	not-for-merge	'refs/pull/558/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f958c31866d05561800c9337031ad59210e37d37	not-for-merge	'refs/pull/559/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+609ba6c7781588e44635f791bacd37c52f540427	not-for-merge	'refs/pull/56/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d1b24ed790e86e5002ef48ada051c9df1b5621c	not-for-merge	'refs/pull/561/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+73f03e130803bb896aff0c42251e16d3e96d1fad	not-for-merge	'refs/pull/562/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0e885daa57fafcd56500cda84e0d082aeb7bd9e6	not-for-merge	'refs/pull/563/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5f328dbbd96b25b5a2564bb7efef5b04c2225b22	not-for-merge	'refs/pull/564/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+29393d1b4b7fabedfae0604b0151c2bd1f2f0840	not-for-merge	'refs/pull/565/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d82c84b5cae5a22bdd5f56a7809344ab1b134c14	not-for-merge	'refs/pull/566/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d0961c186d134100bf4c7139656d422aaaa03e1a	not-for-merge	'refs/pull/567/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ad7de422cfb6ea4911a7ca2ddaab6aafc8baadef	not-for-merge	'refs/pull/568/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2d806d410befe1fa321a3194937b6e35a6266302	not-for-merge	'refs/pull/569/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9c9be367382bf58b72793cfd2f38d51cba1ee08b	not-for-merge	'refs/pull/57/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+45b357b5deb91e04c5ab4e8c50353fe1d5072ea0	not-for-merge	'refs/pull/570/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eb7f5a31adfcd216018ce57a184b446134ec536a	not-for-merge	'refs/pull/571/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+987ecb3638a1d2392ef5cedc88c7827f0f32208c	not-for-merge	'refs/pull/572/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+34ba06ea3bc1db37251df9553b88d04e6281cf0e	not-for-merge	'refs/pull/573/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+68e97ab2d872a2b53ee28b0b1b08a1487d00c83a	not-for-merge	'refs/pull/574/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+021c9f5d57306f9a81eb08d894948346988e2863	not-for-merge	'refs/pull/575/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8e5d0a0d2b730f28f18010867a3019cd302ffc28	not-for-merge	'refs/pull/576/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d5e95ee06d4a7518959b2854899b4bc62ba83be2	not-for-merge	'refs/pull/577/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f8d01dbfb7b2dd41f0238c01addbfc3c7cf654f	not-for-merge	'refs/pull/578/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2d4b3c7e3532a1d8c0ecd8d9b97ac4af4715e5b4	not-for-merge	'refs/pull/579/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3ac58b302a2ab8d92beb21fe56586693f429f713	not-for-merge	'refs/pull/58/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d3a4d637197a5daeb7e225f4cddc41814c8872c8	not-for-merge	'refs/pull/580/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+990eb8ebf8b28bb8700946a8c5293e31d4ea094d	not-for-merge	'refs/pull/581/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+26d275eef4c300ddeda701260179e497f64324ff	not-for-merge	'refs/pull/582/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0f5d4f8cc13e643f264bd371db2abaf8fe962c45	not-for-merge	'refs/pull/583/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+34d80da67b1ee73dcacfa79ac4a90d55bb730a0b	not-for-merge	'refs/pull/584/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d044d201ce3bfb51e79f3ed5552f8e37689405eb	not-for-merge	'refs/pull/585/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+057c31284d80a3432582c4bfb9092a57fee8a447	not-for-merge	'refs/pull/586/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+71aca8f396b2385d4a4a5866bd346ccf36e06e6f	not-for-merge	'refs/pull/587/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e1608ae20f764f43a5dd74c825e355d79a1c3704	not-for-merge	'refs/pull/588/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5f9faee3a2f50aa84044170e0b9aea5c26dee745	not-for-merge	'refs/pull/589/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+af296b6e59132b75efdc5f783b67fd38fe96bd90	not-for-merge	'refs/pull/590/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3cbee4fee5f50e30e9e84c9c6752e75e38b892af	not-for-merge	'refs/pull/591/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a912eb1b154a6ce5cf503f4fc0cb5fc594a5434a	not-for-merge	'refs/pull/592/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f18c190db38faf339198ed7bc33592fd848e22ab	not-for-merge	'refs/pull/593/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+306af99b52addd6baba7cd763dddc58cdd114b12	not-for-merge	'refs/pull/594/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d0382b6c53f8bfa1014a96a3179d444106f1e41	not-for-merge	'refs/pull/595/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fe3469572b5ac8e970c4acc1d8ce260cff4af767	not-for-merge	'refs/pull/596/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5521224c9f90c7e2fff6707fe0b69136cb7bcd46	not-for-merge	'refs/pull/597/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+436d077329ff0dae518e4aabb6c66281de853d02	not-for-merge	'refs/pull/598/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+17980a0a0bdd28643a6b6035640e12d07fe7471c	not-for-merge	'refs/pull/599/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3b77d173e55098ed0d3ff645c2e3faa4c5e1b469	not-for-merge	'refs/pull/6/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+161a09e547f6c6c6eb41e14a04fe369cdd115c46	not-for-merge	'refs/pull/60/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f735f80d2101b22937eb6cf43efd2b861aa61aab	not-for-merge	'refs/pull/600/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+87a4ec8426c21135041a9a67269cec645f964b17	not-for-merge	'refs/pull/601/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4cb66beb3b7c77ed263e1071e67ab922e9b7a6b4	not-for-merge	'refs/pull/602/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3f487a27f2773225c79152125979797a76f71c44	not-for-merge	'refs/pull/603/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1cf595d2e8c4dc257ad2494b2506f98c79d2e534	not-for-merge	'refs/pull/604/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f5187416f919213c3f3d0d356670112ae868eae6	not-for-merge	'refs/pull/605/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e2d3369e9e91d96596ebe0c5771bb1107176656d	not-for-merge	'refs/pull/606/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9055b7dfc86052d4f23e1468dd356bc7e241938d	not-for-merge	'refs/pull/607/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cd3c80f0cbd6e5d3e1a759651fcc957beea52ec0	not-for-merge	'refs/pull/608/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7c7df46f9b08cb398a7042ff1c9c4eca7dbe6086	not-for-merge	'refs/pull/609/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a7642fb1fb23adbfe07bd6584e22dbb2e2712e72	not-for-merge	'refs/pull/61/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+be79523d18d0b9dfee1148b907bbf837908f06ad	not-for-merge	'refs/pull/610/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+127c3c5ec427b96152b14bc3ecba11b1f8e9abbf	not-for-merge	'refs/pull/611/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+62dc037c5409f9b48fb731cbccb1a6d3e7c57385	not-for-merge	'refs/pull/612/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+24c6d1d83adc9c8332463385ecf44eb93bf35201	not-for-merge	'refs/pull/613/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5f83be3fc43f859e9db7dbe09bdacb002b2d799d	not-for-merge	'refs/pull/614/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+87d08e29a5940c8024b5f9ee7e3e1071659cd931	not-for-merge	'refs/pull/615/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a5d8ce1a017e68ea3c8fc512693f28308d00b1a1	not-for-merge	'refs/pull/616/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+85fda3f4ab6c930099511189c17a6f68043a170c	not-for-merge	'refs/pull/617/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+865129d97f93dc1240b4b71e05c5410ccffbe82a	not-for-merge	'refs/pull/618/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d090bca9854ee7167fdb1f921035f16f27a59527	not-for-merge	'refs/pull/619/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d42f3f149762440aa75d840028ba1590584bca66	not-for-merge	'refs/pull/62/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ad79b1f4cd2fafb20601900bc462981db8fa9e58	not-for-merge	'refs/pull/620/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5dadcbcc3f1c78395a0997eed7aefbf046ab8d7d	not-for-merge	'refs/pull/621/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+88cc40180d05be085eb05c479b5305b53a33452d	not-for-merge	'refs/pull/622/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+91d2b72fdae3590087bd6e8a0376e4e9148fc94e	not-for-merge	'refs/pull/623/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a501f8e1cc6d0ac64e3479bfdf076430c8c49357	not-for-merge	'refs/pull/624/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7984f7142224cd46b574dee092393f6e46eb27e6	not-for-merge	'refs/pull/625/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+896fe22ac8a53021a67d8c1674e5976d342967a8	not-for-merge	'refs/pull/626/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f1356c5dcaaf5775ab5308ef8d8307b8703733ec	not-for-merge	'refs/pull/627/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+14e00a524d22d2975af04f1d7b01b9d1bfb5ebfc	not-for-merge	'refs/pull/628/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c0f076959ed0a96ba5173ec46dbb6456a56b485f	not-for-merge	'refs/pull/629/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+56722dfa0a1daa375e99a73c9789e8330085ef3c	not-for-merge	'refs/pull/63/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d6b2883a114c2276d40240f45760ed7c4a60a266	not-for-merge	'refs/pull/630/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+34f45ee1c696a848caefadbf46f2caf903aad300	not-for-merge	'refs/pull/631/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f8b380262131cf8874659469e908a5432dda5908	not-for-merge	'refs/pull/633/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3694cb2ece7df77db561d05581082a2fed850803	not-for-merge	'refs/pull/634/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b90b99c8ae9c923f7e60f547b34b16c645365f8f	not-for-merge	'refs/pull/635/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e040bbfbc58ee5d647d64b8f6825edc31e1bed49	not-for-merge	'refs/pull/636/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+277dae15fa338cacbb332d93ea8fc7d3ae187449	not-for-merge	'refs/pull/637/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1d5fac5b5852b942adf176a1dbe713ba8365802e	not-for-merge	'refs/pull/638/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+718f684827bbc9f45b1de37eede18efc40054913	not-for-merge	'refs/pull/639/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1afb37eb16a3777a0d894689c42bd54f73cacc3f	not-for-merge	'refs/pull/64/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1f8ab2354d92cecd64cae1a2ebb2c06892dabb3f	not-for-merge	'refs/pull/640/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9ef4fe0d6b920ce7464157e35e65bbd3ff5a5e32	not-for-merge	'refs/pull/641/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d0ae0b4de31dbace0e3f9fc1ff89f7bdc4454caf	not-for-merge	'refs/pull/642/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9d695932bc7325ce5cd46f7208bbc798353a2b22	not-for-merge	'refs/pull/643/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a4f6ffd4e9323a879d16a9162d2f6bb2309dbb0b	not-for-merge	'refs/pull/644/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+661fb4a764dfcd42b0cb919f0c9d791c81a86a8c	not-for-merge	'refs/pull/645/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9ec745ab63a257c03cc88aef680f70600a48cd66	not-for-merge	'refs/pull/646/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6ea59176a8f4c3d714d76863896ecf2921d5174e	not-for-merge	'refs/pull/647/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8afebedab52e20049ea1afe3fa48eb679f0742c4	not-for-merge	'refs/pull/648/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f86cef5d9a88a235d036c1d28a05035b0a37a73	not-for-merge	'refs/pull/649/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+54328cef088af06c25313733af479ad860a89930	not-for-merge	'refs/pull/65/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f4f7d153864c425af07be25dd4d23cca985d1581	not-for-merge	'refs/pull/650/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+28afe5e213231b7e3807fb20275aff88de69f265	not-for-merge	'refs/pull/651/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6e1c62c560a4a0c1254a43214c7c18d13a411b05	not-for-merge	'refs/pull/652/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+477b1afed46e3707badb0bc07224c1030c051cac	not-for-merge	'refs/pull/653/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+796cce8a147b87517d6ae35a8dd535977c32a0cc	not-for-merge	'refs/pull/654/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a6437ff9e86dc3586a614afe0baa86a9c143cdf1	not-for-merge	'refs/pull/655/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f8b111a1b103ed37ccd2b117971e7feb77f58fdb	not-for-merge	'refs/pull/656/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+164a35f26b770215e14eeaace202f3b73ddcc06f	not-for-merge	'refs/pull/657/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f92986a3b1c36ab15e0795de1663f3294ddf9eb3	not-for-merge	'refs/pull/658/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a02ce26ceaa69f75c1bb142df802f82762e2d2f0	not-for-merge	'refs/pull/66/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4f7b14d853af3df7d43ca28ac9c724cda7a3d283	not-for-merge	'refs/pull/660/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b223ca3c9118cd8c335ac6e328d3e8f0bcdf7db6	not-for-merge	'refs/pull/661/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+720f19b6203e75f9f8d0c2be75ecbc0c3e7e9025	not-for-merge	'refs/pull/662/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+654601014988fbf8ad403bf8e704f78488834fe7	not-for-merge	'refs/pull/663/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d3ed027e856740a8c449b31cd11a9b47b4406d00	not-for-merge	'refs/pull/664/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b6243fa6d5c03227817516044bfcac58f92f137f	not-for-merge	'refs/pull/665/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+917d8e7e361752539b5e015dc2228e6614de6873	not-for-merge	'refs/pull/666/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c99bcdf45d84210432af49ee8f32c5973e7f6c4e	not-for-merge	'refs/pull/667/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+72ac1b0dc5fcbaeede6f0d14502070e454fe8f57	not-for-merge	'refs/pull/669/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+86078df39c1af6a53639a4a49af3abe0ca1f84b5	not-for-merge	'refs/pull/67/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cb04c3ca6536caba18aa2f0a1b9f09a269a7e3f4	not-for-merge	'refs/pull/670/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f4a86c98b1387e3f48f98bf45d08e69fbaa53814	not-for-merge	'refs/pull/671/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fa00499f73f5bd312d61d4e33de27ce25ac808f0	not-for-merge	'refs/pull/672/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+14144173132b2aaa1ecd1f4256571933a70c66ad	not-for-merge	'refs/pull/673/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eb6b15cd6dd31625cd30357fea7c77fcfa011fb8	not-for-merge	'refs/pull/674/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7118e513b15ca3c8603279329276642962053227	not-for-merge	'refs/pull/675/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d0e7a34baf7ac441c929b7d55f2fc21838f12b2e	not-for-merge	'refs/pull/676/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7ba1f49491898953d32fa0871a21d5418e0c46a2	not-for-merge	'refs/pull/677/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3ac56eeae37c84a5c7ede6faca5358e8363fb7a6	not-for-merge	'refs/pull/678/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8a078a82ebf498db18622b48cbe864a98f8f0b97	not-for-merge	'refs/pull/679/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ab076360824c5f5a4fdaa25b1bf69a559ba9778c	not-for-merge	'refs/pull/68/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6a9c9aad6e1e093f819f2ce6b8452ac7e0ae6ea8	not-for-merge	'refs/pull/680/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bd859906bd1c590705a2820f12cb60557a7ffbd3	not-for-merge	'refs/pull/681/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+11bc5fa486df0ff837ba1795a223da5883fd0f3b	not-for-merge	'refs/pull/682/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+65901b0293e3559c13cdf9d0c2802f09f76f8fb5	not-for-merge	'refs/pull/683/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f23e6bb9c6d2f1519776c806a59d477df4a8acd7	not-for-merge	'refs/pull/684/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+13663b22a37d5793efea8e25000d805897a9c695	not-for-merge	'refs/pull/686/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+59fb3fd7614f5ea86bef8dae6f2d3db686565520	not-for-merge	'refs/pull/687/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9910de52753e4660212321da6c59906b496d152d	not-for-merge	'refs/pull/687/merge' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+47715f1ef02d204033c2a2e0b00ea535205cdd1a	not-for-merge	'refs/pull/688/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c6ef7c1b183e0fbe06693a45efa38e9428c0d75a	not-for-merge	'refs/pull/689/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+440f2de206d904d7093bc6c4db9d889ed59c5e11	not-for-merge	'refs/pull/690/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+154b1f9b3a61f991ca1dff4191c7abd01b42bd73	not-for-merge	'refs/pull/691/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9870b420c456f4f4e5ef586e15b9e2b7037bfd71	not-for-merge	'refs/pull/692/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+927482d4180f0d2bae318d50c7fd730a71077326	not-for-merge	'refs/pull/693/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b3a11c9c336770998e192c9857d0252e0e46b226	not-for-merge	'refs/pull/694/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1513ddbfd0abaf83adea1b99da9ca2870fbef48f	not-for-merge	'refs/pull/695/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d417478319f6240b535fb8b4b64f9d9dc86d8d0e	not-for-merge	'refs/pull/696/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e5cfcfd097367e1563105500768bfc2fdf0efbb5	not-for-merge	'refs/pull/697/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ec45cc7a54f7cab48b8009f3ca70c3340d27cecb	not-for-merge	'refs/pull/698/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+093adb72186294511296d99e5f29e9495448505f	not-for-merge	'refs/pull/7/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+980e2ca70d5ea2350e9da62db6794d0e438550fa	not-for-merge	'refs/pull/70/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8068ec218c03a9bdcd01fccff88ef64a9001a8a0	not-for-merge	'refs/pull/700/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+16ed3ce1551e500103788e35628b0c81a35fa695	not-for-merge	'refs/pull/701/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b1db8af7d4dc3721421af927ab70b7287223c278	not-for-merge	'refs/pull/702/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4dcd793049738baf68c18dce2cd067f7918ae318	not-for-merge	'refs/pull/703/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d0ee565e142d25620ef34135cab910308d1f21d	not-for-merge	'refs/pull/704/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9f1fac6bdcc3dae7f2173afbe7e454e5643118bc	not-for-merge	'refs/pull/705/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bf8fa67b218739c074194ac7ae26873e0b31e50f	not-for-merge	'refs/pull/706/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e2e7652292535a2b86259dc34653577c38e6e27d	not-for-merge	'refs/pull/707/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8cb550f69c1ae41f5ad94bc0870843c83ff7f1af	not-for-merge	'refs/pull/707/merge' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3f24ecb6a9b264b76177c8b9308733ab21ec139d	not-for-merge	'refs/pull/72/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ed7842684ab4b370b92bc1de9532f873d88b4ff3	not-for-merge	'refs/pull/73/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1a5f8ec0aba11d746b259122f04c2c5a6e07c7ef	not-for-merge	'refs/pull/74/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8c76dfe9ea4965cc7773b1c9df3eebc492f6b062	not-for-merge	'refs/pull/75/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e3aa1bd2e06ed7f8c5f123020c3e0b10c5a660db	not-for-merge	'refs/pull/76/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a7d3359087ba0f632b9580aebcab02f933ba8683	not-for-merge	'refs/pull/77/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+49235ff2b3e8f152ea283cc9063b56849dc43359	not-for-merge	'refs/pull/78/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d3dfff5afa0bddc0b14cb25c8466242c681451af	not-for-merge	'refs/pull/79/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+20a4addedbcf4d5b59acd806affc10ebc140044d	not-for-merge	'refs/pull/8/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+974fee11ca6726f1537cacd629fd569a1f5326f2	not-for-merge	'refs/pull/80/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1e1bf2f1ba637d0dc3c4dc9d62a88a1b339933c3	not-for-merge	'refs/pull/81/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2a0205faa5be6a31d40c82e401e075f7c5bb4d96	not-for-merge	'refs/pull/82/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fd9b815edea04c4d9cc71ee6e70aa174262500e0	not-for-merge	'refs/pull/83/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4aaff328567a5fed23970ab463fd30fb6b65d2df	not-for-merge	'refs/pull/84/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e96fd79ec1c9143e684194f0c6c1339e432ea0a9	not-for-merge	'refs/pull/85/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7e9c2da1d7806696ef3287646265cb0201ad205c	not-for-merge	'refs/pull/86/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+586a4696e42d00a2d27054780bc692b7e3824184	not-for-merge	'refs/pull/88/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b48dfd71e45a5e2b95d68ecb4c3eefc30afa4dd9	not-for-merge	'refs/pull/89/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+71c5c70c76c724537c0ede292d7687e459dbe570	not-for-merge	'refs/pull/9/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+447aede574adccbea07d96cac4fcd24383a174b6	not-for-merge	'refs/pull/90/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b73063e6e590e9d2e96f852f0afc87e1e560e12f	not-for-merge	'refs/pull/91/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+66a44eee8dcb4e5a723691c4ab9283e6c8a34439	not-for-merge	'refs/pull/92/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+70de9c9b9cf4530cad18e82653305afcb492fc39	not-for-merge	'refs/pull/93/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ff32bf8ede9dd64e13e033ed1b8d061af429395c	not-for-merge	'refs/pull/94/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a46048965f7e7e08265bf91d4544591460614997	not-for-merge	'refs/pull/95/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+266e04f3ee95d4e33e3412dcfc7764881f5db7eb	not-for-merge	'refs/pull/96/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9c2d42d5bb3c3079142e6ed54a1ead316b833adf	not-for-merge	'refs/pull/98/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1d6f64246260fad40a7009c52379ee5e6c5d2090	not-for-merge	'refs/pull/99/head' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e9f1e4fcb66d5c379810d91709062b8e0ea914d0	not-for-merge	tag '0.10.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c6cdf3feb0829742e3cbb8509992189fc94d31fb	not-for-merge	tag '0.11.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+610dc43492404e8de88fbe86c8f8f772ab8a7db7	not-for-merge	tag '0.11.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+40d666415a934ce8761bab975657d5168c683c7f	not-for-merge	tag '0.12.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a0888680adf49e7d340a30336c0db43756f1e8e0	not-for-merge	tag '0.6' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e1f89c7c55917fc2be69d3ba3927f07566681349	not-for-merge	tag '0.6.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+58d0df13c934647a2814377428e34a6cab2d6804	not-for-merge	tag '0.7.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+004a50f8ae4bf2a37630541e7dba24a3fdf4ba8c	not-for-merge	tag '0.7.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a503f8df8072fbbe7470d0fc1136eb77fb44038c	not-for-merge	tag '0.8.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+40491c51ada2bdc8b9f136f0483b406ed95f575d	not-for-merge	tag '0.8.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+13ab26f71d47f0a31d9457debf67c0937a0755b9	not-for-merge	tag '0.9.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f93702f2015e81f6aa1269caddc5985237216093	not-for-merge	tag '1.1.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cbfc36b6aa0b7b229f3247d5f89f0aa397060871	not-for-merge	tag '1.10.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f7ecb198b0424c2fe49f2c22b8c304c879d4426d	not-for-merge	tag '1.11' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fa70db285d8528982aee1bdc213ea15dfdfe0af2	not-for-merge	tag '1.11.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+8beb60a935aed108861564022c75b0a864970250	not-for-merge	tag '1.11.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+361f4b6607edb64b1bb7eea352fc3f668b67ade6	not-for-merge	tag '1.11.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+da322bf2edb84ca3363243d125bd4a326dde1d73	not-for-merge	tag '1.11.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+be94f106923bdaa3a31b6919de53ad48a2215375	not-for-merge	tag '1.11.5' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0a07c4c30ac246ba17ed10e63a58c8894c9e4566	not-for-merge	tag '1.12' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3d655aa312045f21e2b501561657bc4f449524ee	not-for-merge	tag '1.13' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1f1dabbaa31d27c6bbf8a1eba04dd68cafaad1c2	not-for-merge	tag '1.13.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5f82b1521195dedd3e9a6aa3c0c4454981014875	not-for-merge	tag '1.13.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+a4caf4023f83758d195953b23657891fe0c22252	not-for-merge	tag '1.14' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9b34428bfe54fc8a0e9822948954a85d5a56d140	not-for-merge	tag '1.14.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+91ec4095974aefe90cad9ce8383d220477477603	not-for-merge	tag '1.14.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+4fd253d3022d63574bf746afb6c48ebeb22872f7	not-for-merge	tag '1.14.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2180e197713312cfbd4bb7446e029277c9b86bde	not-for-merge	tag '1.14.5' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+0cc84bd21b61d6675b8558d42c63c4b547a3d9b6	not-for-merge	tag '1.14.6' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e7a8c5e3b4b0581dcc49324229c02f5cfa590e02	not-for-merge	tag '1.14.7' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+742d2896503319a94d8ee6a54a930ee486030882	not-for-merge	tag '1.14.8' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9c0f412f785a4418c8acf923b0d9033c62c9adb1	not-for-merge	tag '1.14.9' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+5998eb68ac218a466d2ab12ce6c8011914ee6c7c	not-for-merge	tag '1.15' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+39869496168358b94dbd9416ef4c50f4c5bcece5	not-for-merge	tag '1.15.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1b74d46c3408556b5bcd9e8477520a325ff37fdd	not-for-merge	tag '1.15.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+eb5882bed68b082bd04f6b47782aa78b6abfae57	not-for-merge	tag '1.2.0' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+960c055fe9a4df32eeef951ca0ed100c6129ef2e	not-for-merge	tag '1.2.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1b950fc875ad8a0143eeb6ca1551c8d65fc94580	not-for-merge	tag '1.2.10' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+48f210adc25504db48edb9f7683f2a38d52d34f3	not-for-merge	tag '1.2.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3a97f14f430749f59a3276bd0c0d39a46c4ae7af	not-for-merge	tag '1.2.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+11d5607c6bb3d3fae346bcbf26cfd70ee37b0dbc	not-for-merge	tag '1.2.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+bd8884d3a963b26d5e70174f0d349ca6b34b192b	not-for-merge	tag '1.2.5' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2d4e7cdcdf74a99f67fedd53dc4784fa4366c14e	not-for-merge	tag '1.2.6' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d8f402205b695d8e8e97d9f592282640eb7389a7	not-for-merge	tag '1.2.7' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+648e2260f13b8da416eab20a067fe7c188f0163d	not-for-merge	tag '1.2.8' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d95803c5e0939c5c54bc5481599b2a89c5154d42	not-for-merge	tag '1.2.9' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+7b5db8795d070936be5321d528ef562415769ed7	not-for-merge	tag '1.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cc2dbc98d34b09100668a482a3419672b91273b8	not-for-merge	tag '1.3.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+3de8759a7d59e7dd3e9a7f20eb728fcde6a907fb	not-for-merge	tag '1.3.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2b691c628b44061fad02e09092dc86ae8b6955bf	not-for-merge	tag '1.3.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b4e05b01601f8a26836133fd809cc44388d4acac	not-for-merge	tag '1.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+fb07d7a99130e26b9a464e021ac27c71289e44b6	not-for-merge	tag '1.4.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+704f0da4b7c719feef8b67a892120742584277f2	not-for-merge	tag '1.4.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+424fbfae799667b5f51cff1f73667991e7784861	not-for-merge	tag '1.5' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2b95a51263bee30f610d98c14d3b07aa91379b3e	not-for-merge	tag '1.5.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2db6393b4606d268b6da0b72f636d82b25703744	not-for-merge	tag '1.5.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+cdc1472e93a8809a3b843531d0be8053fa9ee0ae	not-for-merge	tag '1.6' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+9099d532b6f4b7d4c12ba631e3f19ceb11974d63	not-for-merge	tag '1.7' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+ac4bbf469247a2413eb2f77d6ebb42bb066437c8	not-for-merge	tag '1.7.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f925278d99539529ea7d6b1a612a594df01314ab	not-for-merge	tag '1.7.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+6d67f4efc9386782cf3dca8102b31ae54b1b732b	not-for-merge	tag '1.7.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+201349f3fa97b65944f2960e901b5383a4c7dc20	not-for-merge	tag '1.7.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+87cbdf4712a48e1d2c399059fa6c6cba129d0c07	not-for-merge	tag '1.8' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+e0e3e599e9e51f421ccc949d98b1ddbda1bd45b6	not-for-merge	tag '1.9' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d7b421027617e05bb9c8d8ec9c929ae1d4931649	not-for-merge	tag '1.9.1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+f65e099eddab3f91ca50463787e963c47bf9974f	not-for-merge	tag '1.9.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+2489c4e19c84b67bf7ab43255fd9d20d94cf0fd3	not-for-merge	tag '1.9.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+c378341b1981144b520d312b4518a9e2f0c3f233	not-for-merge	tag '1.9.4' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+71bf26e45b7e3ef8063aa8036acba96604cace68	not-for-merge	tag 'v0.6.2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+d75541845d3c289274f7e58a14f770513ac37c90	not-for-merge	tag 'v0.6.3' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+1e3835bc8ce9bf4d5019c0fa22c872cd27d17cb4	not-for-merge	tag 'v0.7-alpha1' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
+b81163a70fae279558e517684574ddf6fe17e2f3	not-for-merge	tag 'v0.7-alpha2' of https://github.com/NordicSemiconductor/IOS-nRF-Connect-Device-Manager
