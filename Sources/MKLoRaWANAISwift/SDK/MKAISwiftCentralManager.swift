@@ -165,7 +165,7 @@ public final class MKAISwiftCentralManager: NSObject, MKSwiftBleCentralManagerPr
                 self.operationFailed(error, block: failureBlock)
                 return
             }
-            guard let returnData = returnData as? [String: Any] else {
+            guard let returnData = returnData else {
                 self.operationFailed(MKAISwiftError.centralManager("Request data error"), block: failureBlock)
                 return
             }
@@ -195,7 +195,7 @@ public final class MKAISwiftCentralManager: NSObject, MKSwiftBleCentralManagerPr
                 self.operationFailed(error, block: failureBlock)
                 return
             }
-            guard let returnData = returnData as? [String: Any] else {
+            guard let returnData = returnData else {
                 self.operationFailed(MKAISwiftError.centralManager("Request data error"), block: failureBlock)
                 return
             }
