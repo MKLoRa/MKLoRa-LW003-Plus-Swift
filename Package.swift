@@ -8,6 +8,10 @@ let package = Package(
     ],
     products: [
         .library(
+            name: "MKLoRaWANAISwiftSDK",
+            targets: ["MKLoRaWANAISwiftSDK"]
+        ),
+        .library(
             name: "MKLoRaWANAISwift",
             targets: ["MKLoRaWANAISwift"]
         )
@@ -24,6 +28,7 @@ let package = Package(
         .target(
             name: "MKLoRaWANAISwift",
             dependencies: [
+                "MKLoRaWANAISwiftSDK",
                 .product(name: "SnapKit", package: "SnapKit"),
                 .product(name: "MKBaseSwiftModule", package: "MKBaseSwiftModule"),
                 .product(name: "MKSwiftCustomUI", package: "MKSwiftCustomUI"),
@@ -32,6 +37,7 @@ let package = Package(
                 .product(name: "IQKeyboardManagerSwift", package: "IQKeyboardManager"),
             ],
             path: "Sources/MKLoRaWANAISwift",
+            exclude: ["SDK"],
             resources: [
                 .process("Assets")
             ],
@@ -42,6 +48,20 @@ let package = Package(
                 .linkedLibrary("sqlite3"),
                 .linkedFramework("Foundation"),
                 .linkedFramework("UIKit"),
+                .linkedFramework("CoreBluetooth")
+            ]
+        ),
+        .target(
+            name: "MKLoRaWANAISwiftSDK",
+            dependencies: [
+                .product(name: "MKSwiftBleModule", package: "MKSwiftBleModule"),
+            ],
+            path: "Sources/MKLoRaWANAISwift/SDK",
+            swiftSettings: [
+                .define("DEBUG", .when(configuration: .debug))
+            ],
+            linkerSettings: [
+                .linkedFramework("Foundation"),
                 .linkedFramework("CoreBluetooth")
             ]
         ),

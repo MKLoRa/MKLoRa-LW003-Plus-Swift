@@ -70,12 +70,22 @@ Swift Package Manager
 .package(url: "https://github.com/MOKO-iOS-Base-Library/MKLoRaWANSwift-AI.git", branch: "main")
 ```
 
+The package provides two products:
+
+| Product | Contents |
+| --- | --- |
+| `MKLoRaWANAISwiftSDK` | SDK layer only: scanning, connection, data reading and device configuration |
+| `MKLoRaWANAISwift` | SDK layer plus the built-in UI layer |
+
+Depend on `MKLoRaWANAISwiftSDK` if you only need the SDK layer.
+
 Or add it via Xcode: File → Add Package Dependencies... and enter the repository URL.
 
 Then import the module:
 
 ```swift
-import MKLoRaWANAISwift
+import MKLoRaWANAISwiftSDK   // SDK layer only
+// import MKLoRaWANAISwift // SDK layer + built-in UI layer
 ```
 
 Add the bluetooth usage description to your `Info.plist`:
