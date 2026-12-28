@@ -1,7 +1,6 @@
 # LW003-B-PLUS iOS SDK & UI Guide (Swift)
 
 * This package only supports devices based on LW003-B-PLUS.
-* It is the Swift version of the Objective-C module `MKLoRaWAN-AI`, and contains **both the SDK layer and the UI layer**.
 
 ## Contents
 
@@ -95,7 +94,7 @@ Add the bluetooth usage description to your `Info.plist`:
 | `MKSwiftCustomUI` | Base view controller, base table view, cells, alert, picker, HUD |
 | `MKLoRaSwiftCommonModule` | Shared LoRa pages (LoRa, LoRa settings, BLE settings, device info, debugger, OTA, about) |
 | `SnapKit` | Auto layout |
-| `IQKeyboardManagerSwift` | Keyboard avoiding (replaces `MLInputDodger`) |
+| `IQKeyboardManagerSwift` | Keyboard avoiding |
 
 ## Start Developing (SDK)
 
@@ -261,7 +260,7 @@ MKAISwiftInterface.ai_configLorawanRegion(.eu868, sucBlock: {
 
 ### Entry point
 
-`MKAISwiftModuleRouter` replaces the Objective-C `CTMediator` target:
+`MKAISwiftModuleRouter` is the entry point of the built-in UI layer:
 
 ```swift
 // Scan page (the root page of the module)
@@ -317,8 +316,7 @@ this package (`MKAISwiftLoRaPageModel`, `MKAISwiftLoRaSettingModel`, `MKAISwiftL
 
 ### Cloud service (MOKO IoT DM)
 
-The Objective-C module depends on `MKIoTDM_iOS` for login and for creating devices on the cloud.
-The Swift package does not bundle that module; instead the capability is injected:
+The package does not bundle a cloud SDK; the capability is injected:
 
 ```swift
 MKAISwiftCloudService.shared.service = MyCloudService()
@@ -331,29 +329,13 @@ When no implementation is injected, the LoRa settings page works in "not logged 
 
 ### Keyboard handling
 
-`MLInputDodger` is replaced by `IQKeyboardManagerSwift`. Pages that contain text fields call
+Pages that contain text fields call
 `MKLoRaSwiftKeyboardManager.registerDodgeView(view)` in `viewDidLoad`, the same way as
 `MKLoRaSwiftCommonModule`.
-
-## Migration notes (Objective-C → Swift)
-
-| Objective-C | Swift |
-| --- | --- |
-| `MKAICentralManager` | `MKAISwiftCentralManager` |
-| `MKAIInterface` / `MKAIInterface+MKAIConfig` | `MKAISwiftInterface` / `MKAISwiftInterface+Config` |
-| `MKAIXxxController` / `Model` / `Cell` | `MKAISwiftXxxController` / `Model` / `Cell` |
-| `protocol` property of a controller | `pageProtocol` |
-| `LOADICON(@"MKLoRaWAN-AI", ..., @"ai_xxxIcon.png")` | `MKAISwiftResource.icon(name: "ai_xxxIcon")` |
-| `CTMediator` target `Target_LoRaWANAF_Module` | `MKAISwiftModuleRouter` |
-| `MKAITabBarController.delegate` | `MKAISwiftTabBarController.afDelegate` |
-| `MKIoTDM_iOS` | `MKAISwiftCloudService` injection point |
-| `MLInputDodger` | `IQKeyboardManagerSwift` |
-| Masonry | SnapKit |
 
 ## Changelog
 
 ### 1.0.0
 
-* First Swift release, converted from the Objective-C module `MKLoRaWAN-AI`.
-* SDK layer: all read interfaces and configuration interfaces of the Objective-C module.
+* SDK layer: all read interfaces and configuration interfaces.
 * UI layer: scan page, tab bar page (LORA / SCANNER / GENERAL / DEVICE) and all AF specific settings pages.
