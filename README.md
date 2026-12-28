@@ -79,6 +79,15 @@ The package provides two products:
 
 Depend on `MKLoRaWANAISwiftSDK` if you only need the SDK layer.
 
+```swift
+.target(
+    name: "YourApp",
+    dependencies: [
+        .product(name: "MKLoRaWANAISwiftSDK", package: "MKLoRaWANAISwift")
+    ]
+)
+```
+
 Or add it via Xcode: File → Add Package Dependencies... and enter the repository URL.
 
 Then import the module:
